@@ -1,0 +1,10 @@
+Serial - 01
+
+As a Customer, 
+I want login with my valid username and password
+
+So that,
+I can securely access my banking account
+
+Acceptance Criteria
+Customer dashboard is displayed after successful login.
