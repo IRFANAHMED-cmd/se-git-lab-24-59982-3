@@ -1,0 +1,7 @@
+Serial - 02
+
+As a Customer, 
+I want to view account balance
+
+Acceptance Criteria
+Balance is Shown Correctly
